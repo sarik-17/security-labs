@@ -27,4 +27,9 @@ address, connects to a port, and uses TCP to transfer the data.
 3. **ACK:** The client confirms, and the connection is ready.
 
 ## Commands
-To be added after running them in Kali.
+| Command | What it does | Example | 
+|---|---|---|
+| ping | Checks if a server is reachable, Look for the IP address, time= and packet loss | ping -c 4 example.com |
+| traceroute | Shows the path to a server | traceroute example.com |
+| nslookup | finds the IP address behind a domain name | nslookup example.com |
+| curl -v | Shows a web request and response. Shows, Connected to (IP and port 443), lines starting with > (request) and < (server's reply, such as status 200) | curl -v https://example.com |
