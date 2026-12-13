@@ -10,7 +10,7 @@ It has a method, a path, headers and sometimes a body.
 It has a status code, headers and usually a body, such as a web page.
 
 **GET vs POST:** GET asks for data, and any inputs usually go in the URL.
-POST sends data in the request body, such as a login form, but it isn't encrypted without HTTPS. The msg goes with HTTP with TLS for complete encryption of message.
+POST sends data in the request body, such as a login form, but it isn't encrypted without HTTPS. HTTPS is HTTP over TLS, which encrypts the message while it travels.
 
 **Status codes:** Numbers that tell how the request went: 2xx success, 3xx redirect.
 4xx means a problem with the request (404: not found), 5xx means the server failed.
