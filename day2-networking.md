@@ -42,6 +42,8 @@ PING example.com (2606:4700:90d5:72db:f242:0:ef6b:ff98) 56 data bytes
 --- example.com ping statistics ---
 4 packets transmitted, 0 received, 100% packet loss, time 3062ms
 
+**Note:** 100% packet loss here does not mean example.com was down, because `curl` reached it over IPv4. Ping used IPv6, which may not be working on my VM's network. To check: `ping -4 -c 4 example.com`
+
 
 ─$ traceroute example.com   
 traceroute to example.com (2606:4700:8395:72db:f2c5:0:ef6b:ff98), 30 hops max, 80 byte packets
