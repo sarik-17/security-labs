@@ -17,3 +17,18 @@ POST sends data in the request body, such as a login form, but it isn't encrypte
 
 **Cookies:** Small pieces of data a site asks your browser to store and send back later.
 They're often used to keep you logged in. They are used so that when you login into same website , the website knows your last info example, cart , e.t.c.
+
+
+## What I saw in DevTools (Network tab)
+
+**Method:** The page request was a GET, meaning my browser asked the server for the page.
+
+**Status code:** The main page returned 200 (OK). Other requests returned 204, 302 (redirect), 304 (use saved copy) and sometimes 4xx errors.
+
+**Request headers:** Sent by my browser. Host is the site I asked, User-Agent tells my browser and OS, and Accept says what content I can take.
+
+**Response headers:** Sent back by the server. Content-Type says what came back (like text/html), and Set-Cookie asks my browser to store a cookie.
+
+**Why so many requests:** One page triggers many more requests for images, scripts and ads, often to other companies' servers. Ad requests redirect to more ad requests, so the count keeps growing.
+
+**Why this matters for security:** Testing a website means reading and changing these requests, like inputs, cookies and IDs in URLs.
