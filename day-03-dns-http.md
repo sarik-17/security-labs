@@ -32,3 +32,24 @@ They're often used to keep you logged in. They are used so that when you login i
 **Why so many requests:** One page triggers many more requests for images, scripts and ads, often to other companies' servers. Ad requests redirect to more ad requests, so the count keeps growing.
 
 **Why this matters for security:** Testing a website means reading and changing these requests, like inputs, cookies and IDs in URLs.
+
+
+
+## What I saw in DevTools (Network tab)
+
+| Site | Method | Status | Content-Type | Set-Cookie? |
+|---|---|---|---|---|
+| example.com | GET | 200 | text/html | no |
+| google.com | GET | 200 | text/html | yes |
+| github.com | GET | 200 | text/html | yes |
+
+**Request headers:** Sent by my browser. Host is the site I asked, User-Agent tells my browser and OS, and Accept says what content I can take.
+
+**Response headers:** Sent back by the server. Content-Type says what came back, and Set-Cookie asks my browser to store a cookie.
+
+**Same on all sites:** All used GET and returned 200 for the main page.
+**Different:** example.com is a simple page and sets no cookies, while bigger sites set cookies and load many extra requests.
+
+**Why so many requests:** One page triggers more requests for images, scripts and ads, often to other companies' servers.
+
+**Why this matters for security:** Testing a website means reading and changing these requests, like inputs, cookies and IDs in URLs.
