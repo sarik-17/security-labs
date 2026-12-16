@@ -53,3 +53,22 @@ They're often used to keep you logged in. They are used so that when you login i
 **Why so many requests:** One page triggers more requests for images, scripts and ads, often to other companies' servers.
 
 **Why this matters for security:** Testing a website means reading and changing these requests, like inputs, cookies and IDs in URLs.
+
+
+
+## Command
+`curl -v https://example.com`
+
+## What I saw
+- **Request line:** `GET / HTTP/2`. The method (GET), path (/) and HTTP version.
+- **Request headers:** `Host`, `User-Agent`, `Accept`. They tell the server who is asking and what I accept.
+- **Status code:** `200 OK` (paste yours). It means the request worked.
+- **Response headers:** `Content-Type`, `Content-Length`, `Server` (paste yours). They describe what the server sent back.
+- **Body:** The HTML of the page.
+
+## TLS lines (the `*` lines)
+The handshake happens before the request, because it's HTTPS. That's why you see certificate and TLS details first.
+
+## Request vs response
+- **Request:** What the client sends: method, URL, headers (and a body for POST).
+- **Response:** What the server sends back: status code, headers, body.
