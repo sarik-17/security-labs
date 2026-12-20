@@ -28,3 +28,7 @@
 - **Parameterized queries (prepared statements):** Input is sent separately from the query, so it can never be treated as SQL code.
 - **Input validation:** Allow only expected input, but don't rely on this alone.
 - **Least privilege:** Give the app's database account only the access it needs.
+
+## Key takeaway
+- **One-line summary:** SQLi happens when user input is treated as part of the SQL query instead of as plain data, and parameterized queries fix it.
+- **Still to understand:** How `UNION` attacks pull data from other tables (next topic).
