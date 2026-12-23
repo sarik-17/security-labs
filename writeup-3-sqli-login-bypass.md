@@ -11,14 +11,16 @@ Log in as the `administrator` user without knowing the password.
 1. Opened the lab and went to the login page (My account).
 2. Before the attack, a wrong username or password gave an "Invalid username or password" error.
 
-   ![Before injection](screenshots/before.png)
+   <img width="1920" height="1080" alt="Screenshot 2026-12-23 213029" src="https://github.com/user-attachments/assets/937f9092-347b-4beb-a7c3-1090a404bc07" />
+
 
 3. Entered this in the login form:
    - **Username:** `administrator'--`
    - **Password:** anything (for example `test`)
 4. After the attack, I was logged in as administrator and the lab was marked solved.
 
-   ![After injection](screenshots/after.png)
+   <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ac919558-91f7-4b10-9dc0-9674256dd5c8" />
+
 
 ## Why it worked
 - **Original query:** `SELECT * FROM users WHERE username = 'administrator' AND password = 'test'`
