@@ -11,12 +11,14 @@ Make the shop show products that are not released yet, which are normally hidden
 1. Opened the lab and clicked a product category. The URL had a `category` parameter, e.g. `/filter?category=Gifts`.
 2. Before the attack, only released products in that category were shown.
 
-   ![Before injection](sqli-hidden-data-before.png)
+   ![Uploading Screenshot 2026-12-23 212407.png…]()
+
 
 3. Changed the `category` value in the URL to this payload: `/filter?category=Gifts'+OR+1=1--`
 4. After the attack, the page showed all products, including the unreleased ones, and the lab was marked solved.
 
-   ![After injection](sqli-hidden-data-after.png)
+   <img width="1920" height="1080" alt="Screenshot 2026-12-23 212522" src="https://github.com/user-attachments/assets/14a6f4b5-4c9a-4254-b61a-ce386cf36610" />
+
 
 ## Why it worked
 - **Original query:** `SELECT * FROM products WHERE category = 'Gifts' AND released = 1`
