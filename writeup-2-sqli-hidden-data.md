@@ -11,7 +11,8 @@ Make the shop show products that are not released yet, which are normally hidden
 1. Opened the lab and clicked a product category. The URL had a `category` parameter, e.g. `/filter?category=Gifts`.
 2. Before the attack, only released products in that category were shown.
 
-   ![Uploading Screenshot 2026-12-23 212407.png…]()
+   <img width="1920" height="1080" alt="Screenshot 2026-12-23 212407" src="https://github.com/user-attachments/assets/e950d847-8daa-4f9f-81ab-6584c231476f" />
+
 
 
 3. Changed the `category` value in the URL to this payload: `/filter?category=Gifts'+OR+1=1--`
