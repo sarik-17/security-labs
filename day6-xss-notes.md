@@ -36,3 +36,20 @@
 - **Main damage:** SQLi leads to data theft or auth bypass. XSS leads to session theft or acting as the user.
 - **Common root cause:** In both, untrusted input is treated as code instead of plain data.
 - **Fix:** SQLi is fixed with parameterized queries. XSS is fixed with output encoding.
+
+## Reflected vs Stored (quick comparison)
+
+| | Reflected XSS | Stored XSS |
+|---|---|---|
+| **Where the payload lives** | In the request (URL or form) | Saved on the server |
+| **Who is affected** | Only the person who opens the crafted link | Everyone who views the page |
+| **Needs a victim to click a link?** | Yes | No |
+| **Typical places** | Search boxes, URL parameters, error messages | Comments, reviews, profiles |
+
+## Basic test payload
+- **Simple test:** `<script>alert(1)</script>` shows a pop-up if the input is not encoded.
+- **Why alert:** It is a harmless way to prove JavaScript can run on the page. Real attacks would run other code.
+
+## Key takeaway
+- **One-line summary:** XSS happens when a site puts user input into a page without encoding it, so the browser runs that input as code.
+- **Still to understand:** How DOM-based XSS differs, since it happens in client-side JavaScript instead of the server response.
